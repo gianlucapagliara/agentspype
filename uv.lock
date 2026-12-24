@@ -58,7 +58,7 @@ requires-dist = [
     { name = "bidict", specifier = ">=0.23.1,<1" },
     { name = "chronopype", marker = "extra == 'clock'", specifier = ">=0.7.0,<1" },
     { name = "eventspype", specifier = ">=1.2.0,<2" },
-    { name = "processpype", marker = "extra == 'service'", specifier = ">=2.0.0" },
+    { name = "processpype", marker = "extra == 'service'", specifier = ">=2.0.0,<3" },
     { name = "pydantic", specifier = ">=2.12,<3" },
     { name = "pydantic-wizard", marker = "extra == 'wizard'", specifier = ">=0.3.0,<1" },
     { name = "pydantic-wizard", extras = ["web"], marker = "extra == 'ui'", specifier = ">=0.3.0,<1" },
@@ -250,15 +250,15 @@ wheels = [
 
 [[package]]
 name = "chronopype"
-version = "0.7.3"
+version = "0.8.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "eventspype" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/a4/a5e324c09684e0c7020e4d9d05d6c06c098b3f781eabd9f461d8e1d13c8e/chronopype-0.7.3.tar.gz", hash = "sha256:8eacb36bc67a8ade3f22b92c30432cc8473e81acd2db5460db84b3af4b5934f5", size = 90988, upload-time = "2026-03-20T22:23:02.608Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/2a/817e8153bbcccf9c549c625fc33a47c0a1bcbabb3601c3533cc128380c7d/chronopype-0.8.3.tar.gz", hash = "sha256:604c8d0422ba1210efa66e0cbc2e63b18d329f5a089058084d6f147f5e35ec81", size = 102113, upload-time = "2026-03-27T19:37:42.519Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/8e/4ccad941c6993d2510fcd7311607323fbf1e595dd5c037db276c0289fef4/chronopype-0.7.3-py3-none-any.whl", hash = "sha256:6692234c934860f8efe6125df0f1c933a6e64f236f0ee6474fd76f367e54ebbb", size = 21193, upload-time = "2026-03-20T22:23:01.615Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/66/6c0726ca650846254cb26cd445f8a2f4470878e248f65368a8fddae1a564/chronopype-0.8.3-py3-none-any.whl", hash = "sha256:3e2c8069923a6a1692566b72f5d2a240d28e698835ba1cbbb0f8d4c21e100a58", size = 25536, upload-time = "2026-03-27T19:37:41.641Z" },
 ]
 
 [[package]]
@@ -362,15 +362,15 @@ wheels = [
 
 [[package]]
 name = "eventspype"
-version = "1.2.0"
+version = "1.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "async-timeout" },
     { name = "graphviz" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c3/fe/22b202d50694f7bd6ea525237c8e08151d7db8788e0c1ac308da8cf5c41f/eventspype-1.2.0.tar.gz", hash = "sha256:52c5b043029dbd725df3a9eddf7c6fdb2b8cbf74209a9c617b7b48a75a9bf69f", size = 98860, upload-time = "2026-03-22T12:09:29.133Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/30/995cbf64977629b711975402f2e246b6dec8c78869d3380c46127b7cb5e2/eventspype-1.4.2.tar.gz", hash = "sha256:7125bc6ab4db3e3b8d3e690e0ae9b4f6ef969e8c2211969212ce17941ce80c51", size = 114059, upload-time = "2026-06-19T13:49:31.035Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d8/8b/27b64ac980b3f83c2660110bed654f14890cd4eb109cc898a294da180889/eventspype-1.2.0-py3-none-any.whl", hash = "sha256:c0fb74b41cdf9b96369f5ddb16719c0098f30ee566c12ee63ec11dd60a70da28", size = 23527, upload-time = "2026-03-22T12:09:27.774Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/8e/60dc471d17dad5796ec2ba5bc296eaa1d4c7f1de7ffca5625530732fb7e4/eventspype-1.4.2-py3-none-any.whl", hash = "sha256:d8ea9648a82b1b51a4ae02784d93441bea1250b3cc9949466230138a0963e13f", size = 32618, upload-time = "2026-06-19T13:49:29.942Z" },
 ]
 
 [[package]]
@@ -982,7 +982,7 @@ wheels = [
 
 [[package]]
 name = "processpype"
-version = "2.0.0"
+version = "2.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastapi" },
@@ -991,9 +991,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "uvicorn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/47/a5/56e23eaa3cf889c3b3980eec2d6d3019522e72d1eb4166f88beb2fcf544f/processpype-2.0.0.tar.gz", hash = "sha256:37d8cfbc38a950a34577e9cf383bce25b240a60f837b7969f13f5b9b830a6a0b", size = 111292, upload-time = "2026-03-22T14:09:53.789Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b1/f2/286069fc2e8ee38deb4efd00104ea015815b9d5c5a1e51eec9af615a5284/processpype-2.1.3.tar.gz", hash = "sha256:d6e039d7647591ddc9feb0a05be1b0e27fad1e801d36b4d4bcac672618bb860c", size = 170360, upload-time = "2026-03-27T19:37:36.196Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/90/38/ec5f7dce2450516a0ac6996168f2349bc20b91b53ea4e3b56c69a9d757d4/processpype-2.0.0-py3-none-any.whl", hash = "sha256:bf7ad07da19f49620a20c6dfc5606659281a17c3401a5c8462131d85c0330dad", size = 37214, upload-time = "2026-03-22T14:09:52.601Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/81/d632c9a55cf8d4d36735008a3eb8475671a806f6a4feba1110dfbdcf8ef3/processpype-2.1.3-py3-none-any.whl", hash = "sha256:d2bbb2bb40fd7e8d7c9f62edbcb6af1a4a04d597da920c57092d03ab4ded5f66", size = 56024, upload-time = "2026-03-27T19:37:37.044Z" },
 ]
 
 [[package]]
