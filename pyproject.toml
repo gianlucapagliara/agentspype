@@ -18,7 +18,7 @@ dependencies = [
 clock = ["chronopype>=0.7.0,<1"]
 wizard = ["pydantic-wizard>=0.3.0,<1"]
 ui = ["pydantic-wizard[web]>=0.3.0,<1"]
-service = ["processpype>=2.0.0"]
+service = ["processpype>=2.0.0,<3"]
 
 [project.scripts]
 agentspype = "agentspype.runner.cli:main"
